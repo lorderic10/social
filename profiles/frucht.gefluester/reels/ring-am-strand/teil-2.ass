@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Wort,Inter Display Black,86,&H00FFFFFF,&H002DDFFF,&H00250E27,&H750E0412,1,0,0,0,100,100,0,0,1,6.6,4,5,0,0,0,1
+Style: Kopf,Inter Black,39,&H00FFFFFF,&H002DDFFF,&H00250E27,&H80250E27,1,0,0,0,100,100,1.3,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.80,Kopf,,0,0,0,,{\an7\pos(72,198)\fad(0,170)\p1\1c&H40122F&}m 35 0 l 373 0 b 408 0 408 17 408 35 l 408 37 b 408 72 391 72 373 72 l 35 72 b 0 72 0 55 0 37 l 0 35 b 0 0 17 0 35 0
+Dialogue: 0,0:00:00.00,0:00:03.80,Kopf,,0,0,0,,{\an7\pos(491,198)\fad(0,170)\p1\1c&H2EDFFF&}m 35 0 l 151 0 b 186 0 186 17 186 35 l 186 37 b 186 72 169 72 151 72 l 35 72 b 0 72 0 55 0 37 l 0 35 b 0 0 17 0 35 0
+Dialogue: 1,0:00:00.00,0:00:03.80,Kopf,,0,0,0,,{\pos(276,234)\fad(0,170)}FRUCHTGEFLÜSTER
+Dialogue: 1,0:00:00.00,0:00:03.80,Kopf,,0,0,0,,{\pos(584,234)\fad(0,170)\1c&H40122F&}TEIL 2/2
+Dialogue: 1,0:00:00.38,0:00:01.90,Wort,,0,0,0,,{\pos(506,1320)\fs95\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}{\c&H2DE6FF&}Moment mal!
+Dialogue: 1,0:00:01.95,0:00:03.46,Wort,,0,0,0,,{\pos(506,1320)\fs80\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Du hast {\c&H2DE6FF&}uns beiden
+Dialogue: 1,0:00:03.46,0:00:05.51,Wort,,0,0,0,,{\pos(506,1412)\fs87\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}einen {\c&H2DE6FF&}Antrag{\c&HFFFFFF&}\Ngemacht?
+Dialogue: 1,0:00:06.06,0:00:07.96,Wort,,0,0,0,,{\pos(506,1320)\fs95\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Euch {\c&H2DE6FF&}beiden?
+Dialogue: 1,0:00:08.18,0:00:11.17,Wort,,0,0,0,,{\pos(506,1320)\fs86\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Mädels, {\c&H2DE6FF&}dreht{\c&HFFFFFF&}\Neuch mal {\c&H2DE6FF&}um!
+Dialogue: 1,0:00:14.27,0:00:15.77,Wort,,0,0,0,,{\pos(506,1320)\fs109\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}{\c&H2DE6FF&}BRUNO!
+Dialogue: 1,0:00:15.80,0:00:17.64,Wort,,0,0,0,,{\pos(506,1320)\fs97\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}WIR {\c&H2DE6FF&}WARTEN!
+Dialogue: 1,0:00:18.45,0:00:20.37,Wort,,0,0,0,,{\pos(506,1320)\fs86\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Die Hochzeit\N{\c&H2DE6FF&}fällt aus!
+Dialogue: 1,0:00:20.39,0:00:22.04,Wort,,0,0,0,,{\pos(506,1300)\fs91\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Die {\c&H2DE6FF&}Party{\c&HFFFFFF&} bleibt!
+Dialogue: 1,0:00:24.97,0:00:26.61,Wort,,0,0,0,,{\pos(506,1320)\fs81\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}Ich muss für {\c&H2DE6FF&}zwölf
+Dialogue: 1,0:00:26.61,0:00:28.31,Wort,,0,0,0,,{\pos(506,1395)\fs85\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}{\c&H2DE6FF&}Hochzeiten{\c&HFFFFFF&}\Nabwaschen?
+Dialogue: 1,0:00:28.36,0:00:30.00,Wort,,0,0,0,,{\pos(506,612)\fs86\fscx92\fscy92\t(0,85,\fscx100\fscy100)\fad(30,75)}{\c&H2DE6FF&}Gerechte Strafe?

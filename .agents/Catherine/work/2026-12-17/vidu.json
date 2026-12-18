@@ -1,0 +1,16 @@
+[
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-17-loose-moon",
+    "part": 1,
+    "prompt": "Create a six-second vertical 9:16 original miniature sci-fi comedy video. A palm-sized orange robot mechanic has a rounded rectangular enamel body, two circular teal eyes in a dark faceplate, short articulated arms, and a single scratch over its left eye. It works at a brass bench in a warmly lit wooden workshop. A marble-sized blue planet sits in a delicate brass orbit ring; its tiny grey spherical moon rolls loose. 0–1.5 seconds: fixed close-up from slightly above, moon slips out of the orbit ring and rolls across the bench. 1.5–3.5: robot catches it and says in clear English, dry and serious, ‘Your moon’s loose.’ 3.5–5: robot notices an empty circular socket on the ring. 5–6: robot holds the moon beside the socket as a small spring protrudes from the moon; freeze naturally on that arrangement. Warm practical light, shallow depth of field, tactile handmade model aesthetic. Audible clink, rattle and twang; no music. Add legible ‘PART 1’ at top. Maintain coherent object positions and anatomy.",
+    "duration": 6
+  },
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-17-loose-moon",
+    "part": 2,
+    "prompt": "Create a six-second vertical 9:16 continuation in the same miniature workshop and framing. A palm-sized orange robot mechanic has a rounded rectangular enamel body, two circular teal eyes in a dark faceplate, short articulated arms, and a single scratch over its left eye. Warm wooden workshop, brass workbench, marble-sized blue planet in a delicate brass orbit ring, tiny grey spherical moon with a protruding spring. Begin from a fixed close-up slightly above: the robot holds the spring-tipped moon beside the ring’s empty circular socket, exactly matching the previous ending. 0–1 seconds hold the arrangement; 1–3 seconds robot presses the spring into the socket with a clear click; 3–4.5 seconds moon travels once around the planet, robot says in clear dry English, ‘Orbit secured.’ 4.5–6 seconds the entire planet gently rolls away along the bench with the moon still orbiting; robot remains still and watches. Warm practical light, shallow depth of field, tactile handmade model aesthetic. Sound: click, soft hum, rolling rattle; no music. Add legible ‘PART 2’ at top. Keep objects visually continuous and action readable.",
+    "duration": 6
+  }
+]

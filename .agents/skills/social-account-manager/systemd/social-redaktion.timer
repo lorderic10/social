@@ -1,0 +1,11 @@
+[Unit]
+Description=Taegliche TikTok-Recherche und lokale Entwuerfe um 09 Uhr Berliner Zeit
+
+[Timer]
+OnCalendar=*-*-* 09:00:00 Europe/Berlin
+AccuracySec=1min
+Persistent=true
+Unit=social-redaktion.service
+
+[Install]
+WantedBy=timers.target

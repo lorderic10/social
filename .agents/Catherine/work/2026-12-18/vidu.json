@@ -1,0 +1,16 @@
+[
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-18-planet-leak",
+    "part": 1,
+    "prompt": "Six-second vertical 9:16 video, tactile handcrafted miniature sci-fi, warm amber workshop lighting. Fixed tabletop-height close-up of a brass workbench. A marble-sized blue planet rests stationary in a brass cradle; a tiny hole on its front leaks blue water. A small orange robot mechanic enters from the right: rounded rectangular orange body, two circular cyan eyes, thin jointed arms, dark brown utility belt. 0–1.5 seconds: one blue drop falls from the hole to the bench. 1.5–3.5: robot catches the next drop in a silver thimble held beneath the hole, and says in a calm, dry English voice, ‘Ocean leak.’ 3.5–5: with its other hand it raises a tiny tan cork toward the hole. 5–6: hold a clear still frame: cork one millimetre from the hole, thimble directly underneath, robot and planet visible. Add readable small text ‘PART 1’ at top. Two crisp water drips and one soft metal tap, no music. One continuous shot; no extra characters or objects moving.",
+    "duration": 6
+  },
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-18-planet-leak",
+    "part": 2,
+    "prompt": "Six-second vertical 9:16 video, tactile handcrafted miniature sci-fi, warm amber workshop lighting. Fixed tabletop-height close-up of a brass workbench. A marble-sized blue planet rests in a brass cradle. Beside it is a small orange robot mechanic with a rounded rectangular orange body, two circular cyan eyes, thin jointed arms and a dark brown utility belt. Match the opening frame precisely: robot holds a tiny tan cork one millimetre from a hole on the planet’s front, silver thimble directly beneath it. 0–1 second: hold the match frame. 1–2.5: robot pushes cork into the hole; leak stops. Robot says in a calm, dry English voice, ‘Sealed.’ 2.5–4: a second small hole opens on the opposite side and produces a thin sideways water jet. 4–6: jet spins the planet in its cradle like a tiny sprinkler; robot remains still, holding the thimble and staring. Add readable small text ‘PART 2’ at top. Sound: soft cork pop, brief silence, gentle water hiss; no music. One continuous shot; keep the robot and planet visible throughout.",
+    "duration": 6
+  }
+]

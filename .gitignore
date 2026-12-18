@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.sqlite3
+*.sqlite3-*
+media/
+MEMORY.md
+
+# Local configuration, private originals and transient state
+.local/
+.env
+.env.*
+!.env.example
+.github/modernize/.runtime/
+.daily.lock
+.agents/*/work/metrics.json
+profiles/*/reels/*/szenen/[0-9][0-9].json
+profiles/*/reels/*/szenen/*.tmp

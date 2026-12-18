@@ -1,0 +1,28 @@
+# 05 · Frühstück für ein Dorf
+
+**30 Sekunden · 5 Clips à 6 s · 9:16 · 1080 × 1920 · 24 Bilder/s · Deutsch (ohne Dialog)**
+
+Inszeniere eine ruhige ASMR-Miniaturwelt auf einem gedeckten Frühstückstisch. Ein winziger Dorfplatz mit Brunnen, Bäckerei, Backofen und Blumenkästen liegt zwischen einer Kaffeetasse und einem Leinenserviette; warmes Honiggold der Morgensonne fällt von links, Mehlstaub tanzt in den Strahlen. Ein riesiger silberner Löffel senkt einen Tropfen Honig auf den Platz, und die Bäcker des Dorfes machen daraus riesige goldene Brötchen. Makro 100 mm, langsame Schwenks und sanfte Fokuswechsel; alles ist appetitlich, glänzend und ruhig.
+
+## Besetzung und Spielfeld
+
+* Die **Dorfbewohner** sind anderthalb Zentimeter groß und tragen bunte Regenmäntel in Rot, Gelb, Blau und Minzgrün, Strohhüte und winzige Holzschuhe. Drei **Bäcker** in weißen Schürzen, mit bemehlten Händen und hohen Strohhüten stehen an der Backstube; eine Bäckerin mit rotem Kopftuch schiebt den langen Holzbackofen-Schieber.
+* Die **Riesenhand** ist nur als Hand und Handgelenk sichtbar, mit weicher Haut, feinen Linien, kurzen Nägeln und salbeigrünem Leinenärmel. Sie führt den silbernen Löffel mit dem Honig, hält später einen wackelnden Korb fest und streicht mit einem Finger durch den Mehlstaub.
+* Requisiten: silberner Löffel mit dickflüssigem Goldhonig, Dorfplatz aus Pflastersteinen, Brunnen mit Kupferdach, kleine Backstube mit gemauertem Ofen und Kupfertür, langer Holztisch, winzige Nudelhölzer, Weidenkörbe, Backbleche, Mehlwolken und riesige goldbraune Brötchen mit glänzender Kruste.
+* Licht: warmes Honiggold von links, orangefarbenes Ofenfeuer, weiße Mehlpartikel, glasige Honigreflexe. Ton: Morgenvogelgezwitscher, Plätschern des Brunnens, kleines Ofenprasseln, zähes Honigziehen, Mehlpuff, sanfte Teigschläge, knuspriges Krustenknacken, leise Spieluhr.
+
+## Regie und wörtliches Sprechskript
+
+Zeit ab Filmstart in Sekunden. Angaben mit + gelten ab Beginn der jeweiligen Zeile. Nur den Text in Anführungszeichen sprechen. Ein Strich lässt den Dialog frei.
+
+| Zeit | Bild, Spiel und Schnitt | Sprache | Ton und Musik |
+|---|---|---|---|
+| 00–06 | 100-mm-Makro über den Dorfplatz. Morgenlicht liegt auf dem Pflaster, der Brunnen plätschert, Bäcker tragen Bleche, eine Frau fegt die Stufen. +3 ein Schatten fällt über den Platz, der silberne Löffel schiebt sich von oben ins Bild, ein goldener Honigfaden hängt an seiner Lippe. +4,5 ein Tropfen schwillt an, die Bäcker heben die Köpfe und kippen die Strohhüte nach hinten. | — | Morgenraumton, ferne Vögel, leises Brunnenplätschern, Ofenprasseln, weiches Metallschimmern, zähes Honigziehen, eine leise Spieluhr beginnt. |
+| 06–12 | Zeitlupe, 100 mm seitlich. Der Honigtropfen löst sich, fällt und trifft mitten auf den Dorfplatz. +2 er zerfließt zu einer glänzenden goldenen Lache, zieht einen Faden, der in die Sonne blinkt. +3,5 die Bäcker treten näher und tauchen die Finger hinein. +4,5 die Bäckerin mit dem roten Kopftuch nickt begeistert, Mehl stiebt von ihrem Ärmel. | — | Ein satter, zäher „Plopp“, klebriges Honigschmatzen, feines Fadenziehen, winzige Schritte auf Pflaster, Mehlstaub-Puff, die Spieluhr steigt eine Terz höher. |
+| 12–18 | Halbtotale vor der Backstube, 90 mm. Die Bäcker kneten goldfarbenen Teig auf dem Holztisch, ihre Hände hinterlassen Mehlspuren. +2 der Teig bläht sich auf und wächst zu einem riesigen runden Laib. +3,5 die Riesenhand schiebt einen wackelnden Weidenkorb zurück auf die Tischkante. +4,5 die Bäckerin schiebt das Blech mit dem Holzbackofen-Schieber in den gemauerten Ofen. | — | Gleichmäßige Teigschläge, Mehl rieselt, Korb knarzt, hölzerne Backschaufel kratzt, Ofentür kreischt leise, Feuer knistert warm. |
+| 18–24 | 85-mm-Makro vor dem Ofen. Die Kupfertür schwingt auf, goldener Dampf quillt heraus, ein riesiges Brötchen wird auf den Platz gezogen, groß wie ein Haus. +2 die Dorfbewohner tragen Korbstücke, die größer sind als sie selbst. +3 ein Kind im gelben Regenmantel balanciert auf der Kruste. +4,5 ein Bäcker wischt sich die Stirn und hinterlässt einen weißen Mehlhandabdruck auf dem Strohhut. | — | Ofentür scheppert, warmer Dampf zischt, Kruste knackt trocken, winzige Holzschuhe, Weidenkörbe knarren, zufriedenes Tippen, die Spieluhr wird voller. |
+| 24–30 | Die Kamera schwenkt vom zufriedenen Dorf hinauf zum Himmel, 100 mm. Der silberne Löffel kehrt zurück, ein neuer goldener Honigtropfen hängt an seiner Lippe. +2 die Bäcker heben leere Bleche erwartungsvoll entgegen. +3 die Riesenhand hält den Löffel ruhig. +4,5 der Tropfen zittert, glänzt und schwillt genau wie in Sekunde 5. +5,5 Standbild identisch mit dem ersten Frame, Schnitt zurück zum Anfang. | — | Leises Löffelklingen, honigartiges Schimmern, winziges Blechklappern, Vögel, Raumton; die Spieluhr endet auf demselben Ton, mit dem sie begann. |
+
+## Anschluss
+
+Der letzte Frame bei 30 Sekunden muss exakt dem ersten Frame bei 0 Sekunden entsprechen: gleicher Dorfplatz im Honiglicht, gleicher schwebender Löffel, gleicher zitternder Honigtropfen, gleiche wartende Bäcker. Der Honig bleibt immer dickflüssig und goldgelb; er tropft nie daneben und klebt nur auf dem Dorfplatz. Die riesigen Brötchen entstehen zwischen Sekunde 13 und 19 und bleiben bis zum Ende auf dem Platz liegen; die Dorfbewohner essen sie nicht auf. Die Riesenhand berührt nur den Löffel, einen Korb und einmal den Mehlstaub, niemals eine Figur. Die drei Bäcker behalten Schürzen und Strohhüte, die Bäckerin ihr rotes Kopftuch. Die Spieluhr spielt dieselbe sechstönige Melodie wie in den anderen Mini-Welten und fällt am Ende offen in den Anfang zurück. Keine Untertitel, keine Schriftzüge, keine Logos.

@@ -1,0 +1,16 @@
+[
+  {
+    "handle": "pocketplanetrepair",
+    "story": "missing-night",
+    "part": 1,
+    "prompt": "6 seconds, vertical 9:16. In a warm miniature repair workshop, a friendly orange robot mechanic holds a palm-sized blue planet above a chipped brass workbench. The planet rotates but both sides stay brightly lit. Medium close-up, subtle camera push in, consistent design, clear visible mouth. The robot says in English: \u201cYour planet forgot how to sleep.\u201d Soft mechanical hum, no onscreen text. End with the planet centered in both hands.",
+    "duration": 6
+  },
+  {
+    "handle": "pocketplanetrepair",
+    "story": "missing-night",
+    "part": 2,
+    "prompt": "6 seconds, vertical 9:16. Continue with the same orange robot and palm-sized blue planet centered in both hands over the same chipped brass workbench, warm miniature workshop. A small dark gear clicks into place; the planet rotates into night and tiny lights appear. The robot smiles and says in English: \u201cThere. Everyone gets a turn.\u201d Gentle mechanical click, no onscreen text.",
+    "duration": 6
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "concept": "01-fruchtgefluester",
+    "film": "01-das-testament-der-erdbeerkoenigin",
+    "title": "01 · Das Testament der Erdbeerkönigin",
+    "clips_done": 8,
+    "clips_total": 12,
+    "complete": false
+  },
+  {
+    "concept": "01-fruchtgefluester",
+    "film": "02-der-kirschkern-im-ehering",
+    "title": "02 · Der Kirschkern im Ehering",
+    "clips_done": 8,
+    "clips_total": 11,
+    "complete": false
+  },
+  {
+    "concept": "01-fruchtgefluester",
+    "film": "03-die-goldene-banane",
+    "title": "03 · Die goldene Banane",
+    "clips_done": 8,
+    "clips_total": 12,
+    "complete": false
+  },
+  {
+    "concept": "01-fruchtgefluester",
+    "film": "04-avocados-letzter-kern",
+    "title": "04 · Avocados letzter Kern",
+    "clips_done": 8,
+    "clips_total": 11,
+    "complete": false
+  },
+  {
+    "concept": "01-fruchtgefluester",
+    "film": "05-der-apfel-der-zu-spaet-kam",
+    "title": "05 · Der Apfel, der zu spät kam",
+    "clips_done": 8,
+    "clips_total": 12,
+    "complete": false
+  },
+  {
+    "concept": "02-herzchaos",
+    "film": "01-der-platz-neben-mir",
+    "title": "01 · Der Platz neben mir",
+    "clips_done": 7,
+    "clips_total": 9,
+    "complete": false
+  },
+  {
+    "concept": "02-herzchaos",
+    "film": "02-die-neue-in-der-klasse",
+    "title": "02 · Die Neue in der Klasse",
+    "clips_done": 7,
+    "clips_total": 10,
+    "complete": false
+  },
+  {
+    "concept": "02-herzchaos",
+    "film": "03-das-falsche-profil",
+    "title": "03 · Das falsche Profil",
+    "clips_done": 7,
+    "clips_total": 9,
+    "complete": false
+  },
+  {
+    "concept": "02-herzchaos",
+    "film": "04-der-schluessel-unter-der-fussmatte",
+    "title": "04 · Der Schlüssel unter der Fußmatte",
+    "clips_done": 3,
+    "clips_total": 9,
+    "complete": false
+  },
+  {
+    "concept": "02-herzchaos",
+    "film": "05-der-abschied-am-flughafen",
+    "title": "05 · Der Abschied am Flughafen",
+    "clips_done": 3,
+    "clips_total": 10,
+    "complete": false
+  },
+  {
+    "concept": "03-opa-alarm",
+    "film": "01-der-wartezimmer-rekord",
+    "title": "01 · Der Wartezimmer-Rekord",
+    "clips_done": 3,
+    "clips_total": 7,
+    "complete": false
+  },
+  {
+    "concept": "03-opa-alarm",
+    "film": "02-die-selbstbedienungskasse",
+    "title": "02 · Die Selbstbedienungskasse",
+    "clips_done": 3,
+    "clips_total": 6,
+    "complete": false
+  },
+  {
+    "concept": "03-opa-alarm",
+    "film": "03-alexa-wo-ist-mein-hoergeraet",
+    "title": "03 · Alexa, wo ist mein Hörgerät?",
+    "clips_done": 3,
+    "clips_total": 5,
+    "complete": false
+  },
+  {
+    "concept": "03-opa-alarm",
+    "film": "04-die-nummer-67",
+    "title": "04 · Die Nummer 67",
+    "clips_done": 2,
+    "clips_total": 7,
+    "complete": false
+  },
+  {
+    "concept": "03-opa-alarm",
+    "film": "05-das-grillfest",
+    "title": "05 · Das Grillfest",
+    "clips_done": 2,
+    "clips_total": 6,
+    "complete": false
+  },
+  {
+    "concept": "04-mini-welten",
+    "film": "01-die-insel-im-glas",
+    "title": "01 · Die Insel im Glas",
+    "clips_done": 2,
+    "clips_total": 5,
+    "complete": false
+  },
+  {
+    "concept": "04-mini-welten",
+    "film": "02-ein-tropfen-fuer-das-dorf",
+    "title": "02 · Ein Tropfen für das Dorf",
+    "clips_done": 1,
+    "clips_total": 5,
+    "complete": false
+  },
+  {
+    "concept": "04-mini-welten",
+    "film": "03-der-fluss-im-flur",
+    "title": "03 · Der Fluss im Flur",
+    "clips_done": 1,
+    "clips_total": 4,
+    "complete": false
+  },
+  {
+    "concept": "04-mini-welten",
+    "film": "04-der-sturm-im-suppenteller",
+    "title": "04 · Der Sturm im Suppenteller",
+    "clips_done": 1,
+    "clips_total": 5,
+    "complete": false
+  },
+  {
+    "concept": "04-mini-welten",
+    "film": "05-fruehstueck-fuer-ein-dorf",
+    "title": "05 · Frühstück für ein Dorf",
+    "clips_done": 1,
+    "clips_total": 5,
+    "complete": false
+  },
+  {
+    "concept": "05-regelstadt",
+    "film": "01-in-dieser-stadt-bezahlt-man-mit-erinnerungen",
+    "title": "01 · In dieser Stadt bezahlt man mit Erinnerungen",
+    "clips_done": 1,
+    "clips_total": 11,
+    "complete": false
+  },
+  {
+    "concept": "05-regelstadt",
+    "film": "02-in-dieser-stadt-wohnt-jeder-in-einem-glas",
+    "title": "02 · In dieser Stadt wohnt jeder in einem Glas",
+    "clips_done": 1,
+    "clips_total": 11,
+    "complete": false
+  },
+  {
+    "concept": "05-regelstadt",
+    "film": "03-in-dieser-stadt-faellt-der-regen-nach-oben",
+    "title": "03 · In dieser Stadt fällt der Regen nach oben",
+    "clips_done": 1,
+    "clips_total": 11,
+    "complete": false
+  },
+  {
+    "concept": "05-regelstadt",
+    "film": "04-in-dieser-stadt-hat-jeder-einen-schatten-der-einkauft",
+    "title": "04 · In dieser Stadt hat jeder einen Schatten, der einkauft",
+    "clips_done": 1,
+    "clips_total": 12,
+    "complete": false
+  }
+]

@@ -1,0 +1,11 @@
+[Unit]
+Description=TikTok-Redaktion mit drei lokalen Sprachprofilen
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/ai
+UMask=0077
+TimeoutStartSec=50min
+ExecStartPre=-%h/ai/social/.venv/bin/python -m social team metrics --sync
+ExecStart=%h/ai/social/.venv/bin/python -m social team daily --execute --images
+ExecStopPost=%h/ai/social/.venv/bin/python -m social team desk

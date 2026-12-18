@@ -1,0 +1,8 @@
+cryptography>=44,<49
+httpx>=0.28,<1
+msal>=1.31,<2
+filelock>=3.13,<4
+keyring>=25,<26
+playwright>=1.49,<2
+Pillow>=12.2,<14
+tzdata; sys_platform == "win32"

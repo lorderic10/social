@@ -1,0 +1,31 @@
+# 03 · Der Junge im Pferd von Troja
+
+**54 Sekunden · 9 Clips à 6 s · 9:16 · 1080 × 1920 · 24 Bilder/s · Deutsch**
+
+Fotorealistische POV-Reise in das Troja der Sage, kurz vor dem Fall der Stadt. Die Kamera ist dein Blick im Bauch eines hölzernen Pferdes: eng, dunkel, nach Harz und Schweiß riechend, mit dünnen Lichtschlitzen. Draußen flackern Fackeln, drinnen glänzt Bronze. Die letzten drei Clips springen ins helle Sonnenlicht der Ausgrabungsstätte Hisarlik.
+
+## Besetzung und Spielfeld
+
+* **Du** bist junger Krieger im Pferdebauch: kurzes Leinenhemd, Bronzearmschienen, Ledersandalen und die rote Schnur am rechten Handgelenk. Du sprichst nicht; deine Hand entscheidet, als der Junge draußen nach ihr greift.
+* **Odysseus** ist erfahren, dunkelbärtig, mit Narbe an der Schläfe, Bronzekappe und leiser, scharfer Stimme. **Diomedes**, jünger und breitschultrig, hält einen Speer und schweigt. **Ilos**, etwa zwölf, Sohn einer Palastdienerin, trägt ein staubiges ockerfarbenes Gewand, eine Tonlampe und einen kleinen Tontalisman in Pferdeform. **Julian** ist die ruhige, warme Erzählerstimme, die dich mit „Du“ führt.
+* Schauplatz ist der Burghof von Troja bei Nacht: das hölzerne Pferd auf einem Schlitten vor dem Palasttor, Wachtfeuer, Rauch und Weinfässer. Drinnen ein enger Hohlraum aus groben Planken, Seilen und Speeren. Der Schluss zeigt den Hügel von Hisarlik mit einem großen hölzernen Nachbau und Besuchergruppen.
+
+## Regie und wörtliches Sprechskript
+
+Zeit ab Filmstart in Sekunden. Angaben mit + gelten ab Beginn der jeweiligen Zeile. Nur den Text in Anführungszeichen sprechen. Ein Strich lässt den Dialog frei.
+
+| Zeit | Bild, Spiel und Schnitt | Sprache | Ton und Musik |
+|---|---|---|---|
+| 00–06 | Finsternis im Pferdebauch, 35 mm. Die Augen gewöhnen sich an einen Lichtschlitz; deine Hand mit roter Schnur umklammert eine Holzrippe. +3 ein zweiter Schlitz zeigt die fackelhelle Hofmauer. +5 Staub tanzt im Licht. | +0,4 Julian „Troja. Zeit der Sage. Du sitzt im Bauch eines Pferdes aus Holz.“ +4,3 Odysseus „Atme durch den Mund. Sie hören jedes Knarzen.“ | Gedämpfte Feiertrommeln, knarrendes Holz, kontrollierter Atem. |
+| 06–12 | Durch die Schlitze: der Burghof, Fackeln, schlendernde Wachen. Der Schatten des Pferdes liegt riesig an der Mauer. Diomedes verlagert den Speer. +4 kleine nackte Füße unter den Planken, eine Stimme direkt unter dir. | +0,5 Julian „Die Stadt feiert. Sie glaubt, den Krieg gewonnen zu haben.“ +3,8 Ilos „Ich weiß, dass du da drin bist.“ | Ferne Becher, ein Hund bellt, unten ein Kinderflüstern. |
+| 12–18 | Ein Gesicht erscheint am Spalt: Ilos mit rußiger Wange und Tonlampe, in der Faust ein kleiner Tonpferd-Talisman. Odysseus packt dein Handgelenk. +3,5 deine Hand schiebt sich durch den Spalt, der Junge drückt dir den Talisman in die Handfläche. +5 sein Blick sucht deine Augen. | +0,7 Ilos „Meine Schwester sagt, das Pferd hat einen Bauch voller Schatten.“ +2,6 Odysseus „Nicht rühren.“ +3,8 Ilos „Gib mir deine Hand.“ +5 Ilos „Meine Mutter arbeitet im Palast. Lasst sie leben.“ | Öllampe knistert, Holz reibt, ein angehaltener Atemzug. |
+| 18–24 | Durch den Spalt deutet Ilos auf eine kleine Pforte. +2,5 auf der Stadtmauer flammt ein Signalzeichen auf. Über dir öffnet sich die Falltür, ein Seil fällt herab. Deine Hand rutscht am Seil hinab, Sand unter den Sandalen. Ilos wartet im Schatten. | +0,5 Odysseus „Jetzt. Leise wie Schatten.“ +3,4 Ilos „Dort entlang. Die Wache schläft.“ | Seil knirscht, Waffen klirren leise, das Fest wird zur Ferne, ein dumpfer Puls. |
+| 24–30 | Du folgst Ilos an der Mauer entlang, vorbei an einer schlafenden Wache mit Weinkrug. +2,5 vor dem Palasttor deutet der Junge nach oben. +4 Odysseus hebt die Hand, Diomedes stemmt den Riegel hoch. +5 deine Hand drückt den Talisman. | +0,5 Julian „Du bist mitten in der berühmtesten Nacht der Antike.“ +3,2 Julian „Doch sie steht in keinem alten Bericht.“ +5 Ilos „Meine Mutter ist oben.“ | Fackelzischen, leichte Schritte, ein tiefer Streicherton. |
+| 30–36 | Makro auf den Tonpferd-Talisman in deiner Hand. +2 harter Schnitt ins Tageslicht: Hisarlik, ein großer hölzerner Pferde-Nachbau. Ein Junge in Turnschuhen mit roter Schnur streckt die Hand durch eine Planke. +4,5 seine Mutter wartet am Weg. | +0,4 Julian „Homers Ilias erwähnt das hölzerne Pferd mit keinem Wort.“ +3,6 Julian „Erst Odyssee und Vergil erzählen es.“ +5,4 Mutter „Komm, der Bus fährt!“ | Vögel, Menschenstimmen, Handy-Klick; ein fernes Streichermotiv. |
+| 36–42 | Im Inneren des Nachbaus, Blick durch die Schlitze auf die Ebene. +2,5 von außen schiebt sich eine Kinderhand mit roter Schnur herein, sie hält ein kleines Tonpferd aus dem Andenkenladen. +4 der Junge kichert. +4,8 eine Führerin zeigt auf die Mauerreste. | +0,7 Junge „Da ist jemand drin!“ +2,5 Julian „Troja liegt in der Türkei. Neun Städte liegen übereinander.“ +5,4 Führerin „Über dreitausend Jahre alt.“ | Vogellaute, Stimmengewirr, ein heller Glockenton. |
+| 42–48 | Besucher gehen an den Ausgrabungen vorbei. +2,5 eine Archäologin kniet im Graben und streicht mit dem Pinsel über Scherben. +4 der Junge läuft eine Schautafel entlang. | +0,5 Julian „In einer Schicht fanden Archäologen Brandspuren und Pfeilspitzen.“ +3,5 Julian „Von einem hölzernen Pferd: kein Splitter.“ | Wind über der Ebene, Schritte auf Kies, ein einzelner tiefer Trommelschlag. |
+| 48–54 | Der Junge mit der roten Schnur steht vor dem Bauch des hölzernen Pferdes und hält seinen Talisman. Die Kamera im Inneren schiebt sich langsam auf die Schlitze zu; seine Hand legt sich an das Holz. +4 die Hand hebt sich. | +0,5 Julian „Vielleicht hat das Pferd nie existiert.“ +2,8 Julian „Troja aber gab es wirklich.“ +4,3 Julian „Deine Hand bleibt ihre Geschichte.“ | Kinderlachen verklingt, Wind, ein leises Echo von Odysseus' Stimme, dann Stille. |
+
+## Anschluss
+
+Vor Sekunde 30 gibt es nur historische Ausstattung: Leinen, Bronze, Ton, Öllampen, grobes Holz; keine Steigbügel. Der Tonpferd-Talisman wechselt bei Sekunde 32 in ein modernes Andenken gleicher Form. Die rote Schnur am rechten Handgelenk bleibt bei POV und modernem Jungen sichtbar. Odysseus' „Nicht rühren“ wird bei Sekunde 53 nur als Flüsterecho wiederholt. Die Ilias-Aussage wird nie eingeblendet. Kein Blut, keine Kampfszenen, keine Untertitel außer für gesprochene Sätze.

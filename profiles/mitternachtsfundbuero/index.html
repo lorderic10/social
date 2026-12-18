@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Mitternachtsfundbüro · @mitternachtsfundbuero</title>
+<style>
+:root { --tone:#ffcc77 }
+
+* { box-sizing:border-box }
+body { margin:0; color:#15213a; background:#f6f7fb; font:1rem/1.5 system-ui,sans-serif }
+main { margin:auto; max-width:60rem; padding:2rem clamp(1rem,4vw,2.25rem) }
+nav,header,footer { display:flex; align-items:center; gap:1rem }
+nav { justify-content:space-between; margin-bottom:1.75rem; font-size:.9rem }
+nav span,small { color:#526079 }
+a { color:#304acf; text-decoration:none; font-weight:600 }
+a:hover { text-decoration:underline }
+a:focus-visible { outline:3px solid #304acf; outline-offset:.25rem }
+header { padding:clamp(1rem,5vw,3rem); gap:clamp(1.5rem,5vw,3rem); background:var(--tone); border-radius:1.5rem }
+img { display:block; object-fit:cover; width:clamp(8rem,22vw,14rem); height:auto; aspect-ratio:1; border-radius:50%;
+  border:.3rem solid #fff; box-shadow:0 .4rem 1rem #15213a19 }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(1.45rem,3.8vw,2.2rem); letter-spacing:-.04em; line-height:1.18; overflow-wrap:anywhere }
+p { font-size:1.06rem; max-width:44ch; margin-top:1rem; white-space:pre-line }
+article { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; margin:1.3rem 0 }
+section { border:1px solid #dce1ea; background:white; border-radius:1rem; padding:1.25rem }
+h2 { font-size:1.13rem; margin-bottom:.55rem }
+h2 a { color:inherit }
+section > a { display:block; padding:.75rem 0; border-top:1px solid #e8ebf3; font-weight:500; overflow-wrap:anywhere }
+footer { font-size:.9rem; flex-wrap:wrap }
+@media (max-width:42rem) {
+  header { flex-direction:column; text-align:center; gap:1rem; padding:1.5rem 1rem }
+  article { grid-template-columns:1fr; gap:.75rem }
+  nav { font-size:.82rem }
+  main { padding-top:1rem }
+}
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../../.agents/index.html#redaktion-Richard">← Redaktionsübersicht</a><span>Lokaler Entwurf</span></nav>
+  <header>
+    <a href="profile.png"><img alt="Mitternachtsfundbüro" src="profile.png" width="224" height="224"></a>
+    <div><h1>Mitternachtsfundbüro</h1>@mitternachtsfundbuero<p>Nachts finden wir, was dem Herzen fehlt. 🗝️🌙
+Kleine KI-Geschichten aus dem Fundbüro.</p></div>
+  </header>
+  <article>
+    <section><h2><a href="posts/">Beiträge ↗</a></h2></section>
+    <section><h2><a href="reels/">Storyboards ↗</a></h2><a href="reels/2026-12-17-der-verlorene-mut/storyboard.md">Ein Knopf voll Mut</a></section>
+  </article>
+  <footer><a href="bio.txt">Bio</a><a href="README.md">README</a><a href="../../.agents/index.html#redaktion-Richard">Alle Projekte</a></footer>
+</main>
+</body>
+</html>

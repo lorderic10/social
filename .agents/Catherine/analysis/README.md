@@ -1,0 +1,24 @@
+# English AI creator research — 17 December 2026
+
+[Creator data](creators.csv) is sorted by the historical follower figure reported by each source, not a current ranking. English-language reporting or titles alone are weaker evidence than hearing dialogue. TikTok pages were blocked to the research browser; none of these clips was independently watched. Nine provisional leads meet the available evidence threshold, not the requested twelve; verify spoken language, live handles, current counts and individual posts before treating them as a final shortlist. Do not equate historical snapshots or creator self-reports with current counts.
+
+## Individual content and transferable hypotheses
+
+- [Fruit Love Island](https://en.wikipedia.org/wiki/Fruit_Love_Island): the source identifies an AI-generated episodic reality-show parody and reports 3M followers in nine days. The recognizable relationship format and serialized premise suggest a test of a clear unresolved choice. No particular scene or sequence has been viewed here. The record is a historical report, not attribution of growth to any device.
+- [Granny Spills](https://time.com/7329699/ai-influencers-tiktok-granny-spills/): TIME reports a distinct pink-clad synthetic advice persona and quotes an English line contrasting flowers with luxury bags. Hypothesis: a stable visual silhouette and compact character opinion make a clip quickly recognizable. Test original lines about weather, not imitation of her persona or wording.
+- [AI Explains AI](https://www.theinformation.com/articles/meet-the-ainfluencers-14-creators-using-generative-ai-to-gain-big-followings/): the article describes an AI avatar explaining AI. Hypothesis: the identity of the presenter can reinforce the subject; test an original repair character explaining a visually obvious problem. The article's follower snapshot is historical.
+- [Rastamouse](https://www.reddit.com/r/agi/comments/1lucew5): creator reports a Veo-generated Jamaican mouse and 55K followers; self-report, not independent analytics. Hypothesis: a recurring character can support multiple sketches. Do not copy the character or assume retention performance.
+
+## Prioritized experiments
+
+1. Publish only after authorization: first test a 15–20 second standalone first part with an immediately visible problem and an ending that resolves one question while posing another; compare three-second hold and completion against later stories when platform analytics exist.
+2. Test the same original setting with a visual reveal versus an opening dialogue question across separate stories; small samples are directional and time and topic confound results.
+3. Test a still image with a readable visual question, tracking views and saves separately from video views. Keep one variable at a time where practical. Do not claim a causal winner without adequate data.
+
+Each avatar has a ceiling of two stories and five images combined per day. A story may have multiple parts; schedule parts within the total cap and keep each part understandable. No performance is guaranteed.
+
+## Additional review: local video logs and interviews
+
+The repository's earlier review actually sampled the following videos; the descriptions below are taken from those logs, not newly watched. Metrics come from its 16 December snapshot. [The Creator C02](../../../analysis/the-creator.md) reports English sound and uses a prolonged contest: empty seats and a janitor indicate time passing. Test a repair whose surrounding workshop changes as progress occurs. [AI viral shorts A03 and A06](../../../analysis/ai-viral-shorts.md) have English subtitles and documented continuity across installments: a tree and castle reappear as the next part starts. Test reusing the workbench, camera angle and broken planet as a comprehensible handoff. [DoctorBusiness D03](../../../analysis/doctorbusiness.md) documents a repeated opening that becomes a doorway. Test a missing mechanical component that later functions as a visible solution. Video sampling can miss rapid action; the local descriptions are not a complete shot list.
+
+[BigYowie interview](https://www.kapwing.com/resources/what-it-takes-to-make-viral-ai-video-content-we-asked-bigfoot/) describes an AI cryptid vlog and reports over 250K followers at the time. [Bigfoot Vlogs](https://starbelo.com/use-case/bigfoot-vlogs-ai-tiktok-1-1m-followers/) reports 1.1M followers on 19 October 2026 and a 1.2M-play numbered vlog; this is a secondary account, not independently verified. Their numbered recurring persona suggests testing continuity with different original characters, not assuming repetition alone caused reach. Language for these accounts remains provisional pending hearing posts. Follower and view rankings are separate because they measure different things. Nine leads are included, below the requested 12; additional entries require verifiable handle, metric, AI and language evidence.

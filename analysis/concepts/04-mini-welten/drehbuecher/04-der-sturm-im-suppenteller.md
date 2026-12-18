@@ -1,0 +1,28 @@
+# 04 · Der Sturm im Suppenteller
+
+**30 Sekunden · 5 Clips à 6 s · 9:16 · 1080 × 1920 · 24 Bilder/s · Deutsch (ohne Dialog)**
+
+Inszeniere eine ruhige ASMR-Miniaturwelt in einem großen weißen Porzellanteller mit dünnem blauem Rand. Der Teller steht auf hellem Leinen und ist mit klarer, goldener Brühe gefüllt, die wie ein Meer schimmert. In der Mitte liegt eine winzige Felseninsel mit Moos, einem rot-weiß gestreiften Leuchtturm und einem kleinen Hafen. Ein riesiger silberner Löffel wirbelt die Brühe zu Wellen auf, bis die Riesenhand ein winziges Holzschiff in den sicheren Hafen setzt. Weiches Fensterlicht von rechts, aufsteigender Dampf, funkelnde Fettaugen; die Kamera fährt langsam über den Tellerrand und wechselt zwischen Aufsicht und seitlicher Makroperspektive.
+
+## Besetzung und Spielfeld
+
+* Die **Dorfbewohner** auf der Insel sind anderthalb Zentimeter groß, tragen gelbe, rote und blaue Regenmäntel, Südwester und Strohhüte. Der Leuchtturmwärter in gelbem Ölzeug steht zuerst am Hafen, später oben in der Laterne und hält ein winziges Fernrohr.
+* Die **Riesenhand** ist nur als Hand und Handgelenk zu sehen, mit weicher Haut, feinen Linien, salbeigrünem Leinenärmel und heller Naht. Zuerst führt sie den silbernen Löffel, später hebt und setzt sie das Daumen und Zeigefinger geführte Miniaturschiff ein.
+* Requisiten: weißer Porzellanteller mit blauem Rand, goldklare Brühe mit winzigen Petersilienflocken, silberner Suppenlöffel, Leuchtturm mit rot-weißem Ring und Messinglaterne, Holzpier, winziges Holzschiff mit Stoffsegel und Takelage, kleine Schiffsglocke, Felsen aus Ton und Granit, Moospolster.
+* Licht: warmes Nachmittagsfensterlicht von rechts, goldene Reflexe auf der Brühe, weiße Dampfschwaden, bernsteinfarbenes Laternenlicht. Ton: tiefes Porzellanbrummen, Löffelstreifen über Keramik, wirbelnde Brühe, kleine Schiffsglocke, Miniatur-Seile, warmer tiefer Streicherklang und eine leise Spieluhr.
+
+## Regie und wörtliches Sprechskript
+
+Zeit ab Filmstart in Sekunden. Angaben mit + gelten ab Beginn der jeweiligen Zeile. Nur den Text in Anführungszeichen sprechen. Ein Strich lässt den Dialog frei.
+
+| Zeit | Bild, Spiel und Schnitt | Sprache | Ton und Musik |
+|---|---|---|---|
+| 00–06 | Aufsicht 100 mm auf den Suppenteller. Die Brühe liegt spiegelglatt, die Insel mit dem Leuchtturm steht ruhig in der Mitte, das kleine Holzschiff schaukelt am Holzpier. +3 der Leuchtturmstrahl streicht einmal über die Brühe. +4,5 der Schatten des Löffels schiebt sich von oben ins Bild, der Dampf teilt sich. | — | Tiefes Porzellanbrummen, hauchfeines Dampfzischen, sanftes Schaukeln der Brühe, ein warmer tiefer Grundton, zwei leise Spieluhrnoten. |
+| 06–12 | Seitliche Makroaufnahme 90 mm. Die Riesenhand taucht den silbernen Löffel am Tellerrand ein und zieht einen langsamen Kreis. +2 die Ringe werden zu Wellen und lecken an die Felsen. +3 das Schiff schaukelt heftiger, die kleine Schiffsglocke läutet, der Wärter im gelben Ölzeug läuft zum Pier. +4,5 ein zweiter, schnellerer Kreis; der Löffel streift hörbar den Porzellangrund. | — | Löffel schabt über Keramik, Brühe beginnt zu wirbeln, ein anschwellendes Windrauschen, helle kleine Glocke, Wasser klatscht an Fels, leises Geigen-Pizzicato. |
+| 12–18 | Makro-Aufsicht auf den Wirbel, 85 mm. Der Löffel kreist schneller, die Brühe türmt sich in der Mitte, Schaumblasen und Petersilienflocken rotieren. +2 eine Welle schwappt über den Pier, das Holzschiff wird hinausgespült. +3 der Leuchtturmstrahl stottert, die Figuren halten ihre Südwester fest. +4,5 das Schiff dreht sich zum Tellerrand, das Segel kippt. +5 die Riesenhand hebt den Löffel aus der Brühe, Tropfen fallen auf die Linse. | — | Tiefer Strudel-Gurgelton, dumpfes Porzellan-Hallen, rauschendes Wasser, scharfe kleine Rufe? Nein, nur Wind und Glocke; Streicher schwellen an, die Spieluhr verstummt. |
+| 18–24 | 90 mm von oben. Der Löffel liegt mit einem Klicken auf der Untertasse. Die Fingerspitzen der Riesenhand fangen das wirbelnde Schiff behutsam ab und setzen es in den ruhigen Lee-Hafen hinter dem Leuchtturm. +2,5 eine Figur wirft ein Seil und zieht das Schiff fest. +3,5 die Brühe beruhigt sich, der Dampf lichtet sich. +4,5 der Leuchtturmstrahl findet seinen gleichmäßigen Rhythmus zurück. | — | Heller Löffel-Klick auf Porzellan, weiches Eintauchen des Schiffsrumpfs, feines Seilknarren, zurückweichendes Wasser, warmer Grundton kehrt zurück, Spieluhr setzt wieder ein. |
+| 24–30 | Aufsicht 100 mm, identisch mit dem Beginn. Das Schiff schaukelt am Pier, der Leuchtturmstrahl streicht über die Brühe, alles ist still. +2,5 die Hand zieht sich aus dem Bild zurück. +4 eine letzte Welle läuft als dünner Ring zum Tellerrand. +5,5 Standbild exakt wie bei Sekunde 0, Schnitt zurück zum Anfang. | — | Ein einzelner weicher Tropfen, feines Porzellanklingen, warmer tiefer Grundton, die Spieluhr endet auf dem ersten Ton und beginnt von vorn. |
+
+## Anschluss
+
+Der letzte Frame bei 30 Sekunden muss exakt dem ersten bei 0 Sekunden entsprechen: gleiche Aufsicht, gleiches Schiff am Pier, gleicher Leuchtturmstrahl, gleicher Dampfschleier. Der silberne Löffel liegt ab Sekunde 18 auf der Untertasse und bleibt dort bis zum Ende. Die Brühe bleibt golden und klar; Schaum und Wirbel dürfen nie über den Tellerrand schwappen. Das Holzschiff ist ab Sekunde 6 am Pier vertäut, wird in Sekunde 16 bis 18 hinausgespült, in Sekunde 19 bis 21 zurückgesetzt und ist ab dann wieder festgemacht. Die Riesenhand erscheint nur am Löffel und am Schiff; die Insel wird nie angehoben. Der Leuchtturmstrahl dreht sich gleichmäßig weiter, außer im Sturm zwischen Sekunde 14 und 21. Keine Untertitel, keine Schriftzüge, keine Logos.
