@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 from ..ai.providers import PROVIDERS
-from ..ai.vidu import RESOLUTIONS
+from ..ai.vidu import ASPECT_RATIOS, RESOLUTIONS
 from .common import content_summary, read_secret
 
 
@@ -35,7 +35,7 @@ def _generate(service, args):
     return service.generate_content(
         args.prompt, args.kind, args.account, provider=args.provider,
         reference_images=tuple(args.reference_image), duration=args.duration, resolution=args.resolution,
-        off_peak=args.off_peak, audio=args.audio, dry_run=args.dry_run,
+        aspect_ratio=args.aspect_ratio, off_peak=args.off_peak, audio=args.audio, dry_run=args.dry_run,
     )
 
 
@@ -108,7 +108,8 @@ def register(subparsers):
                        default="", help="Videoanbieter nur für diesen Auftrag auswählen.")
     video.add_argument("--reference-image", type=Path, action="append", default=[], metavar="DATEI",
                        help="Lokales Referenzbild mitsenden. Wiederholbar für Vidu und MiniMax H3-NC.")
-    vidu = generate.add_argument_group("Vidu Q3 Turbo im Hochformat 9:16")
+    vidu = generate.add_argument_group("Vidu Q3 Turbo")
+    vidu.add_argument("--aspect-ratio", choices=ASPECT_RATIOS, help="Seitenverhältnis (Vorgabe 9:16).")
     vidu.add_argument("--duration", type=int, metavar="SEKUNDEN", help="1–16 Sekunden, mit Referenzen 3–16 (Vorgabe 6).")
     vidu.add_argument("--resolution", choices=RESOLUTIONS, help="Auflösung (Vorgabe 540p).")
     vidu.add_argument("--off-peak", action=argparse.BooleanOptionalAction,

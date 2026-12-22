@@ -1,5 +1,5 @@
 {
-  "Richard": {"language": "de", "handles": ["frucht.gefluester"]},
+  "Richard": {"language": "de", "handles": ["frucht.gefluester"], "video_format": "minute"},
   "Jorge": {"language": "es", "handles": ["luzdelosobjetos"]},
   "Catherine": {"language": "en", "handles": ["pocketplanetrepair"]}
 }

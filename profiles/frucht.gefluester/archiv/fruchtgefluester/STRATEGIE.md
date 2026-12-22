@@ -1,0 +1,3 @@
+# Strategie: Fruchtgeflüster
+
+Früchte erleben kleine zwischenmenschliche Konflikte in einer warmen, humorvollen Marktgemeinde. Deutsche Dialoge, sichtbare Emotion, klares Problem im ersten Bild. Kurze Folgen mit eigener Mini-Auflösung und echtem Anschluss, keine bloße Wiederholung. Kennzeichnung „KI-generiert“ bei generierten Bildern und Videos sowie Plattformkennzeichnung nach aktuellem Stand. Pro Tag höchstens zwei Geschichten und fünf Bilder zusammen. Start mit [Die vertagte Hochzeit](../../reels/richard-die-vertagte-hochzeit/PRODUKTION.md) und [Markttag](../../posts/richard-markttag/POST.md). Reichweite und Zuschauerbindung messen, Hypothesen nicht als Fakten ausgeben.

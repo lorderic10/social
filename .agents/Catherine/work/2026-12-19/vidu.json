@@ -1,0 +1,16 @@
+[
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-19-planet-stuck-at-noon",
+    "part": 1,
+    "prompt": "Six-second vertical 9:16 video, tactile handcrafted miniature sci-fi in a warm brass-and-wood workshop. One consistent character: small orange robot mechanic, rounded rectangular body, two circular cyan eyes, thin jointed arms, dark brown utility belt. Tabletop-height locked medium close-up. A marble-sized blue-green planet sits on a visible horizontal axle in a brass cradle under a fixed tiny lamp; its bright side faces the camera. A tiny clock dial on the cradle points at noon. 0–1.5 s: show planet and axle completely still. 1.5–3.5 s: robot points to axle and says in clear, dry English, “Stuck at noon.” 3.5–5 s: robot inserts a small brass winding key into the axle socket. 5–6 s: hold the precise handoff frame: key inserted but unturned, robot’s hand on key, bright side facing camera. Warm amber practical light, readable silhouettes, gentle shallow depth of field. Quiet workshop hum and one metallic tick, no music. Add small clear on-screen text ‘PART 1’. No other characters, cuts, logos or extra text.",
+    "duration": 6
+  },
+  {
+    "handle": "pocketplanetrepair",
+    "story": "2026-12-19-planet-stuck-at-noon",
+    "part": 2,
+    "prompt": "Six-second vertical 9:16 video, tactile handcrafted miniature sci-fi in a warm brass-and-wood workshop. Same character: small orange robot mechanic, rounded rectangular body, two circular cyan eyes, thin jointed arms, dark brown utility belt. Locked tabletop-height medium close-up. Match the opening exactly: marble-sized blue-green planet on a horizontal axle in a brass cradle, bright side toward camera, small brass winding key inserted in axle socket with robot’s hand on it. A fixed tiny lamp lights the planet; its visible cord runs beside the key and into a nearby socket. 0–1 s hold the match. 1–2.5 s robot turns the key once; planet rotates smoothly. Robot says in clear, dry English, ‘Time restored.’ 2.5–4 s a tiny clock hand on the cradle moves as the planet rotates into night. 4–6 s the turning key catches the lamp cord and pulls its plug visibly out of the socket; lamp and workshop lights go dark together, leaving only robot’s two cyan eyes visible. One winding tick, tiny plug click, then silence; no music. Add small clear on-screen text ‘PART 2’ before the blackout. No other characters, cuts, logos or extra text.",
+    "duration": 6
+  }
+]

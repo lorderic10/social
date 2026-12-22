@@ -38,6 +38,13 @@ _SCHEMA = _object(
 )
 
 
+_MINUTE_SCHEMA = _object(
+    "analysis", "memory", "story", "title", "image_title", "image_prompt", "image_caption", "story_caption",
+    sources=_SCHEMA["properties"]["sources"],
+    parts={"type": "array", "items": _object("script", "prompt")},
+)
+
+
 def _validate_shape(value, schema):
     if schema["type"] == "object":
         if not isinstance(value, dict) or value.keys() != schema["properties"].keys():
@@ -53,14 +60,19 @@ def _validate_shape(value, schema):
         raise ValueError("Ungültiges Textfeld im Tagesentwurf.")
 
 
-def _validate(value):
-    _validate_shape(value, _SCHEMA)
-    if (len(value["parts"]) != 2 or len(value["story"]) > 60
+def _validate(value, *, minute=None):
+    if minute is None:
+        # Cached drafts, including image jobs, keep the format they were created with.
+        minute = isinstance(value, dict) and "story_caption" in value
+    _validate_shape(value, _MINUTE_SCHEMA if minute else _SCHEMA)
+    if (len(value["parts"]) != (6 if minute else 2) or len(value["story"]) > 60
             or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value["story"])):
-        raise ValueError("Genau zwei Teile und ein gültiger Story-Slug sind erforderlich.")
+        raise ValueError("Anzahl der Szenen oder Story-Slug ungültig.")
     for part in value["parts"]:
-        if len(part["prompt"]) > 5000 or len(part["caption"]) > 2200:
+        if len(part["prompt"]) > 5000 or len(part.get("caption", "")) > 2200:
             raise ValueError("Vidu-Prompt oder Beitragstext zu lang.")
+    if minute and len(value["story_caption"]) > 2200:
+        raise ValueError("Beitragstext zum Film zu lang.")
     if len(value["image_caption"]) > 2200:
         raise ValueError("Bildtext zu lang.")
     for url in value["sources"]:
@@ -94,11 +106,11 @@ def _command(*, image=False):
             "--enable" if image else "--disable", "image_generation"]
 
 
-def _generate(task: str) -> dict:
+def _generate(task: str, *, minute=False) -> dict:
     with tempfile.TemporaryDirectory(prefix="social-daily-") as tmp:
         schema = Path(tmp) / "schema.json"
         output = Path(tmp) / "result.json"
-        schema.write_text(json.dumps(_SCHEMA), encoding="utf-8")
+        schema.write_text(json.dumps(_MINUTE_SCHEMA if minute else _SCHEMA), encoding="utf-8")
         command = _command() + ["--output-schema", str(schema), "--output-last-message", str(output), "-"]
         subprocess.run(command, input=task, encoding="utf-8", cwd=tmp, env=_environment(), check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=TIMEOUT)
@@ -155,12 +167,28 @@ def _post(name, day, handle):
     return str(target)
 
 
-def _task(name, language, day, handle):
+def _task(name, language, day, handle, *, minute=None):
+    if minute is None:
+        minute = roster()[name].get("video_format") == "minute"
+    format_task = (
+        "Plane einen durchgehenden 60-Sekunden-Film. parts enthält genau sechs aufeinanderfolgende "
+        "Szenen à 10 Sekunden. Jede Szene hat ein drehfertiges Skript mit Dialog und Timing und einen "
+        "eigenständigen Vidu-Prompt bis 5000 Zeichen für 9:16. Übernimm Figuren, Slang und Anschlüsse "
+        "konsistent. story_caption ist eine gemeinsame, ausführlich diskutierende Caption zum ganzen "
+        "Film mit Gesellschaftsbezug, Zuschauerfrage und KI-Hinweis. Das aktuelle Kanalprofil und "
+        "die Einführung gelten auch dann, wenn ältere Entwürfe ein anderes Thema hatten."
+        if minute else
+        "parts enthält genau zwei aufeinanderfolgende Teile à 6 Sekunden. Je Teil drehfertiges Skript "
+        "mit Dialog und Timing, eigenständiger Vidu-Prompt bis 5000 Zeichen für 9:16 mit konsistenten "
+        "Figuren, Ton und Kamera sowie fertige Caption mit KI-Hinweis."
+    )
     base = AGENTS / name
     _checked(AGENTS / "skills" / "social-account-manager" / "SUB_ROLE.md")
     _checked(base / "memory" / "INTRO.md")
     files = [base / "analysis" / "README.md", base / "analysis" / "creators.csv",
              base / "work" / "metrics.json"]
+    if minute:
+        files.append(AGENTS.parent / "profiles" / handle / "STRATEGIE.md")
     for folder in ("analysis", "memory"):
         recent = sorted(p for p in _checked(base / folder).glob("????-??-??.md") if p.stem < day)
         files.extend(recent[-3:])
@@ -190,9 +218,7 @@ derselben Reihenfolge gelisteten öffentlichen Original-URLs. Keine erfundenen Q
 Kennzahlen oder Sichtungen. Fasse in memory neue Erkenntnisse und offene Prüfungen zusammen.
 Erfinde neue, eigenständige Inhalte passend zu Bio und Kanalziel. Vermeide Wiederholungen.
 Für @{handle} genau eine Story mit title und kurzem story-Slug (a-z, Ziffern, Bindestrich,
-ohne Datum). parts enthält genau zwei aufeinanderfolgende Teile à 6 Sekunden. Je Teil
-drehfertiges Skript mit Dialog und Timing, eigenständiger Vidu-Prompt bis 5000 Zeichen
-für 9:16 mit konsistenten Figuren, Ton und Kamera sowie fertige Caption mit KI-Hinweis.
+ohne Datum). {format_task}
 Für denselben Kanal ein eigenständiges Bild mit image_title, umsetzbarem image_prompt (Motiv, Komposition,
 Licht, Stil, 9:16) und fertiger image_caption mit KI-Hinweis. Captions bis 2200 Zeichen.
 Kontext als JSON
@@ -217,10 +243,18 @@ def _render(base, day, language, handle, draft):
     }
     script = f"# {draft['title']}\n"
     prompts = []
+    minute = "story_caption" in draft
+    duration = 10 if minute else 6
     for i, part in enumerate(draft["parts"], 1):
-        script += f"\n## {part_label} {i} · 6 s\n\n{part['script']}\n\n### {caption}\n\n{part['caption']}\n"
-        files[reel / f"caption-{i}.txt"] = part["caption"] + "\n"
-        prompts.append({"handle": handle, "story": story, "part": i, "prompt": part["prompt"], "duration": 6})
+        label = "Szene" if minute else part_label
+        script += f"\n## {label} {i} · {duration} s\n\n{part['script']}\n"
+        if not minute:
+            script += f"\n### {caption}\n\n{part['caption']}\n"
+            files[reel / f"caption-{i}.txt"] = part["caption"] + "\n"
+        prompts.append({"handle": handle, "story": story, "part": i, "prompt": part["prompt"], "duration": duration})
+    if minute:
+        script += f"\n## {caption}\n\n{draft['story_caption']}\n"
+        files[reel / "caption.txt"] = draft["story_caption"] + "\n"
     files[reel / "storyboard.md"] = script
     # The Vidu list is committed last and serves as the completion marker.
     files[base / "work" / day / "vidu.json"] = json.dumps(prompts, indent=2, ensure_ascii=False) + "\n"
@@ -256,6 +290,7 @@ def _one(name, config, day, execute):
             raise ValueError("Der angefangene Tagesentwurf gehört zu einem anderen Profil.")
         # A retry after interrupted file delivery reuses the validated draft.
         cached = cache.is_file()
+        minute = None
         if cached:
             if not binding.exists():
                 raise ValueError("Kontozuordnung des angefangenen Tagesentwurfs fehlt.")
@@ -266,8 +301,9 @@ def _one(name, config, day, execute):
                     raise ValueError(f"Tagesdatei in {subdir} existiert bereits.")
             _checked(AGENTS.parent / "profiles" / handle / "reels")
             _checked(AGENTS.parent / "profiles" / handle / "posts" / f"{day}-image")
-            draft = _generate(_task(name, config["language"], day, handle))
-        _validate(draft)
+            minute = config.get("video_format") == "minute"
+            draft = _generate(_task(name, config["language"], day, handle, minute=minute), minute=minute)
+        _validate(draft, minute=minute)
         files = _render(base, day, config["language"], handle, draft)
         for path, text in files.items():
             if _checked(path).exists() and path.read_text(encoding="utf-8") != text:

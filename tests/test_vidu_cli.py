@@ -72,6 +72,11 @@ class ViduCommandTests(unittest.TestCase):
             self.invoke("settings", "balance", "vidu")
         self.assertEqual(len(self.requests), 1)
 
+    def test_landscape_preview(self):
+        result = self.invoke("content", "generate", "video", "Meer", "--provider", "vidu",
+                             "--aspect-ratio", "16:9", "--dry-run")
+        self.assertEqual(result["video_options"]["aspect_ratio"], "16:9")
+
     def test_dry_run_estimates_both_modes_without_key_network_or_saved_job(self):
         image = self.root / "boat.png"
         Image.new("RGB", (256, 256), "blue").save(image)

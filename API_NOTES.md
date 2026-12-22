@@ -25,7 +25,7 @@ Anthropic und DeepSeek werden ausschließlich für Chat verwendet. Eine Bild- od
 
 ### Vidu Q3 Turbo
 
-Der Videoanbieter `vidu` nutzt `viduq3-turbo` auf `https://api.vidu.com/ent/v2` mit dem Header `Authorization: Token <API-Key>`. Die [CLI-Beispiele](USAGE.md#vidu-q3-turbo) zeigen Einrichtung, Probelauf und Abruf. Der Python-Aufruf lautet `client.start_video(prompt, "viduq3-turbo", reference_images=(pfad,), duration=6, resolution="540p", audio=True, off_peak=True)`. Das Seitenverhältnis ist 9:16. Der Prompt darf einschließlich Kanalkontext bis zu 5000 Zeichen enthalten.
+Der Videoanbieter `vidu` nutzt `viduq3-turbo` auf `https://api.vidu.com/ent/v2` mit dem Header `Authorization: Token <API-Key>`. Die [CLI-Beispiele](USAGE.md#vidu-q3-turbo) zeigen Einrichtung, Probelauf und Abruf. Der Python-Aufruf lautet `client.start_video(prompt, "viduq3-turbo", reference_images=(pfad,), duration=6, resolution="540p", audio=True, off_peak=True)`. Die Vorgabe ist 9:16. Für Querformat übergib `aspect_ratio="16:9"`. Der Prompt darf einschließlich Kanalkontext bis zu 5000 Zeichen enthalten.
 
 - Ohne Bild verwendet der Client [`POST /text2video`](https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/text-to-video) mit 1 bis 16 Sekunden Laufzeit.
 - Mit 1 bis 7 lokalen Bildern verwendet er [`POST /reference2video`](https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video) mit 3 bis 16 Sekunden Laufzeit. `images` enthält Base64-Daten-URLs in der angegebenen Reihenfolge. Die gesamte JSON-Anfrage ist auf 20 MB begrenzt. JPEG, PNG und WebP benötigen mindestens 128 Pixel pro Seite. Die längere Seite muss kürzer als das Vierfache der kürzeren sein.

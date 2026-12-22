@@ -59,7 +59,9 @@ class ViduTests(unittest.TestCase):
         self.responses.append({"task_id": "job_2", "state": "created"})
         self.client.MAX_REQUEST_BYTES = 100
         job = self.client.start_video("Ufer", VIDU_Q3_TURBO, reference_images=(image,),
-                                      resolution="720p", duration=3)
+                                      resolution="720p", duration=3, aspect_ratio="16:9")
+        self.assertEqual(job["video_options"]["aspect_ratio"], "16:9")
+        self.assertEqual(json.loads(self.requests[0].content)["aspect_ratio"], "16:9")
         self.assertEqual(job["video_options"]["estimated_credits"], 15)
         self.assertNotIn("data:image", str(job))
         request, = self.requests
@@ -74,7 +76,7 @@ class ViduTests(unittest.TestCase):
         small, wide = self.root / "too-small.png", self.root / "too-wide.png"
         Image.new("RGB", (127, 128)).save(small)
         Image.new("RGB", (512, 128)).save(wide)
-        for options in ({"duration": 0}, {"duration": 17}, {"duration": True}, {"audio": False},
+        for options in ({"aspect_ratio": "3:7"}, {"duration": 0}, {"duration": 17}, {"duration": True}, {"audio": False},
                         {"resolution": "4k"}, {"off_peak": "yes"}, {"reference_images": (missing,) * 8},
                         {"reference_images": (missing,), "duration": 2}):
             with self.subTest(options=options), self.assertRaises(AIError):

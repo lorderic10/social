@@ -634,11 +634,12 @@ class AppService:
     def generate_content(self, prompt: str, kind: str, account_id: str = "", *, provider: str = "",
                          reference_images: tuple[Path, ...] = (), dry_run: bool = False,
                          duration: int | None = None, resolution: str | None = None,
+                         aspect_ratio: str | None = None,
                          off_peak: bool | None = None, audio: bool | None = None) -> dict:
         prompt = _required(prompt, "Inhaltsbeschreibung", 12000)
         if kind not in {"text", "image", "video"}:
             raise ValueError("Unbekannter Inhaltstyp.")
-        options = {k: v for k, v in {"duration": duration, "resolution": resolution,
+        options = {k: v for k, v in {"duration": duration, "resolution": resolution, "aspect_ratio": aspect_ratio,
                                      "off_peak": off_peak, "audio": audio}.items() if v is not None}
         if kind != "video" and (provider or reference_images or dry_run or options):
             raise ValueError("Die angegebenen Videooptionen sind nur für Videos verfügbar.")

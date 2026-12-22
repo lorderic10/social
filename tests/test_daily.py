@@ -48,6 +48,38 @@ class DailyTests(unittest.TestCase):
     def invoke(self, day=DAY, avatar="Richard"):
         return daily.run(execute=True, avatar=avatar, day=day)["avatars"]["Richard"]
 
+    def test_minute_film_has_six_scenes_and_one_shared_caption(self):
+        config = TEAM["Richard"] | {"video_format": "minute"}
+        result = draft() | {"story_caption": "Was würdest du tun? KI-Film",
+                            "parts": [{"script": f"Szene {i}", "prompt": f"Bild {i}"} for i in range(6)]}
+        with (
+            patch.object(daily, "roster", return_value={"Richard": config}),
+            patch.object(daily, "_generate", return_value=result) as generate,
+        ):
+            self.assertEqual(self.invoke()["status"], "complete")
+            self.assertIn("60-Sekunden-Film", generate.call_args.args[0])
+            self.assertTrue(generate.call_args.kwargs["minute"])
+            self.assertEqual(self.invoke()["status"], "skipped")
+        clips = json.loads((self.work / "vidu.json").read_text())
+        self.assertEqual([x["duration"] for x in clips], [10] * 6)
+        root = self.tmp / "profiles/apfel/reels" / f"{DAY}-blue-door"
+        self.assertEqual((root / "caption.txt").read_text().strip(), result["story_caption"])
+        self.assertFalse((root / "caption-1.txt").exists())
+        self.assertIn("Szene 6 · 10 s", (root / "storyboard.md").read_text())
+        from PIL import Image
+        image = self.tmp / "scene.png"
+        Image.new("RGB", (72, 128)).save(image)
+        with patch.object(daily, "_illustration", return_value=image):
+            self.which.return_value = None
+            self.assertEqual(Path(daily._post("Richard", DAY, "apfel")).read_bytes(), image.read_bytes())
+        with self.assertRaises(ValueError):
+            daily._validate(draft(), minute=True)
+        with self.assertRaises(ValueError):
+            daily._validate(result, minute=False)
+        for change in ({"parts": result["parts"][:2]}, {"story_caption": "x" * 2201}):
+            with self.assertRaises(ValueError):
+                daily._validate(result | change, minute=True)
+
     def test_preview_and_invalid_input_have_no_side_effects(self):
         plan = daily.run(day=DAY)
         self.assertEqual(list(plan["avatars"]), list(TEAM))

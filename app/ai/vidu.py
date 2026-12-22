@@ -14,6 +14,7 @@ RATES = {
     "text2video": {"540p": (7, 4), "720p": (12, 6), "1080p": (13, 7)},
     "reference2video": {"540p": (4, 2), "720p": (10, 5), "1080p": (13, 7)},
 }
+ASPECT_RATIOS = ("9:16", "16:9")
 RESOLUTIONS = tuple(RATES["text2video"])
 SIZE_ERROR = "Die Vidu-Anfrage darf einschließlich Base64-Bildern höchstens 20 MB groß sein."
 
@@ -45,6 +46,7 @@ def _data_url(path: Path, remaining: int) -> str:
 
 def prepare(prompt: str, model: str, *, reference_images: tuple[Path, ...] = (),
             duration: int = 6, resolution: str = "540p", off_peak: bool = True,
+            aspect_ratio: str = "9:16",
             audio: bool = True) -> tuple[dict, dict]:
     """Return the API payload and a separate, persistable summary for the CLI."""
     if model != VIDU_Q3_TURBO:
@@ -56,6 +58,8 @@ def prepare(prompt: str, model: str, *, reference_images: tuple[Path, ...] = (),
     minimum = 3 if reference_images else 1
     if type(duration) is not int or not minimum <= duration <= 16:
         raise AIError(f"Die Videolänge muss bei Vidu zwischen {minimum} und 16 Sekunden liegen.")
+    if aspect_ratio not in ASPECT_RATIOS:
+        raise AIError("Bitte 9:16 oder 16:9 für Vidu wählen.")
     if resolution not in RESOLUTIONS:
         raise AIError("Bitte 540p, 720p oder 1080p für Vidu wählen.")
     if not isinstance(audio, bool) or not isinstance(off_peak, bool):
@@ -64,7 +68,7 @@ def prepare(prompt: str, model: str, *, reference_images: tuple[Path, ...] = (),
         raise AIError("Vidu Off-Peak erfordert Ton. Für ein stummes Video zusätzlich --no-off-peak wählen (Normaltarif).")
 
     mode = "reference2video" if reference_images else "text2video"
-    options = {"duration": duration, "resolution": resolution, "aspect_ratio": "9:16",
+    options = {"duration": duration, "resolution": resolution, "aspect_ratio": aspect_ratio,
                "off_peak": off_peak, "audio": audio}
     payload = {"model": model, "prompt": prompt, **options}
     if reference_images:

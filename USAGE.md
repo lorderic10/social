@@ -97,7 +97,7 @@ python -m social content generate video "Eine Möwe landet auf einem Strandkorb.
 
 Für eine Bildreferenz ergänze `--reference-image figur.png`. Du kannst die Option für bis zu sieben lokale JPEG-, PNG- oder WebP-Dateien wiederholen. Die CLI prüft die Bilder mit Pillow. Bei einer älteren Installation aktualisiere die aktive Umgebung mit `python -m pip install -r social/app/requirements.txt`. Mit `--account KONTO-ID` bezieht die Prüfung auch die Kanalbeschreibung aus dem Tresor ein.
 
-Die Voreinstellung erzeugt **6 Sekunden im Hochformat 9:16 mit 540p, Ton und Off-Peak**. Die Schätzung steht in `video_options.estimated_credits`. Nach der [Vidu-Preisliste](https://platform.vidu.com/docs/pricing) vom 17.12.2026 sind das mit Referenzen **12 Credits**, bei reinem Text **24 Credits**. Die Abrechnung von Vidu ist maßgeblich. Off-Peak kann [bis zu 48 Stunden](https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video) dauern.
+Die Voreinstellung erzeugt **6 Sekunden im Hochformat 9:16 mit 540p, Ton und Off-Peak**. Für Querformat ergänze bei `content generate video` die Option `--aspect-ratio 16:9`. Die Schätzung steht in `video_options.estimated_credits`. Nach der [Vidu-Preisliste](https://platform.vidu.com/docs/pricing) vom 17.12.2026 sind das mit Referenzen **12 Credits**, bei reinem Text **24 Credits**. Die Abrechnung von Vidu ist maßgeblich. Off-Peak kann [bis zu 48 Stunden](https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/reference-to-video) dauern.
 
 | Option | Wirkung |
 | --- | --- |
